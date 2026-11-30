@@ -54,7 +54,3 @@ El pcap de interno de esa prueba tiene que mostrar origen `10.9.100.4`, no `10.9
 ## 6. Jorge: el panel de playit
 
 Los clientes y el pcap usan `147.185.221.213:12015`, UDP hacia `127.0.0.1:51820`, sin Proxy Protocol. Hay que confirmar que el túnel sigue publicado ahí. Si el puerto cambió, se actualizan los clientes y la sección de configuración del informe.
-
-## 7. Lista oficial para la portada
-
-En el material aparecen Jorge Almeida, Andrés Greffa y Raymond Portilla. Faltan el nombre oficial del curso, la fecha de entrega y confirmar si esos tres son todos los integrantes.
