@@ -1,1 +1,4 @@
 .DS_Store
+proyecto/empresa/borde/wireguard/wg0.conf
+proyecto/empresa/borde/wireguard/wg0.pub
+proyecto/cliente/wg0.conf
